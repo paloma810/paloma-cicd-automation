@@ -1,0 +1,9 @@
+# ログファイル
+*.log
+
+# macOS
+.DS_Store
+
+# 環境変数ファイル
+.env
+.env.local
